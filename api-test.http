@@ -1,0 +1,20 @@
+### 分类列表
+GET http://localhost:8080/api/categories
+
+### 推荐新闻列表
+GET http://localhost:8080/api/news?category=recommend
+
+### 科技新闻搜索
+GET http://localhost:8080/api/news?category=tech&keyword=AI
+
+### 新闻详情
+GET http://localhost:8080/api/news/1
+
+### 视频列表
+GET http://localhost:8080/api/videos
+
+### 收藏列表
+GET http://localhost:8080/api/favorites
+
+### 收藏或取消收藏
+POST http://localhost:8080/api/favorites/1/toggle
