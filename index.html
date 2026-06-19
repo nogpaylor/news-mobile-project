@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>新闻展示手机程序 - 界面设计原型</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="phone" aria-label="新闻展示手机程序界面原型">
+      <header class="status-bar">
+        <span>9:41</span>
+        <span>5G 100%</span>
+      </header>
+
+      <nav class="top-bar">
+        <button class="icon-btn" aria-label="返回">‹</button>
+        <h1>科技新闻</h1>
+        <button class="icon-btn" aria-label="搜索">⌕</button>
+      </nav>
+
+      <section class="search-row">
+        <input type="search" placeholder="搜索新闻标题、作者或关键词" aria-label="搜索新闻">
+      </section>
+
+      <section class="tabs" aria-label="新闻分类">
+        <button class="active">推荐</button>
+        <button>国内</button>
+        <button>科技</button>
+        <button>财经</button>
+        <button>视频</button>
+      </section>
+
+      <section class="hero-news">
+        <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=80" alt="新闻直播间">
+        <div class="hero-copy">
+          <span>实时更新</span>
+          <h2>新一代智能终端发布，行业应用加速落地</h2>
+          <p>阅读量 8.2万 · 10分钟前</p>
+        </div>
+      </section>
+
+      <section class="quick-stats" aria-label="今日数据">
+        <div><strong>128</strong><span>今日新闻</span></div>
+        <div><strong>36</strong><span>视频更新</span></div>
+        <div><strong>6</strong><span>频道</span></div>
+      </section>
+
+      <section class="content-stack">
+        <article class="news-card selected" data-view="detail">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=400&q=80" alt="城市新闻图">
+          <div>
+            <h3>城市公共服务数字化升级，移动端成为主要入口</h3>
+            <p>新华社 · 20分钟前</p>
+            <span>阅读量 12.4万</span>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=400&q=80" alt="科技新闻图">
+          <div>
+            <h3>AI 助手进入新闻生产流程，内容审核效率提升</h3>
+            <p>科技日报 · 42分钟前</p>
+            <span>阅读量 7.6万</span>
+          </div>
+        </article>
+        <article class="video-card" data-view="video">
+          <div class="video-thumb">
+            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=80" alt="视频缩略图">
+            <button aria-label="播放视频">▶</button>
+          </div>
+          <h3>一分钟看懂本周行业热点</h3>
+          <p>视频 · 03:28 · 1小时前</p>
+        </article>
+      </section>
+
+      <section class="detail-panel" aria-label="新闻详情预览">
+        <div class="panel-header">
+          <span>详情页</span>
+          <button>收藏</button>
+        </div>
+        <h2>城市公共服务数字化升级，移动端成为主要入口</h2>
+        <p class="meta">作者：新华社 · 最后更新时间：2026-06-19 20:30</p>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="详情新闻配图">
+        <p>应用通过聚合新闻接口展示标题、缩略图、阅读量和更新时间。用户点击列表记录后进入详情页，查看标题、作者、更新时间以及图文混排内容。</p>
+      </section>
+
+      <footer class="bottom-nav" aria-label="底部导航">
+        <button class="active">首页</button>
+        <button>视频</button>
+        <button>收藏</button>
+        <button>我的</button>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
